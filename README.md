@@ -34,13 +34,11 @@ CalmResume is a quiet, formal, one-page web resume by **awekh studio**. It combi
 
 ## Preview
 
-Final screenshots should use these names:
+| Desktop | Mobile |
+| --- | --- |
+| ![CalmResume desktop preview](preview/calmresume-desktop.png) | ![CalmResume mobile preview](preview/calmresume-mobile.png) |
 
-- `preview/calmresume-desktop.jpg`
-- `preview/calmresume-mobile.jpg`
-- `preview/calmresume-print.jpg`
-
-They are not embedded until the release screenshots are added, so this README remains free of broken images. Capture requirements are documented in [preview/README.md](preview/README.md).
+Capture requirements are documented in [preview/README.md](preview/README.md).
 
 ## Tech stack
 
@@ -185,4 +183,4 @@ CalmResume is available under the [MIT License](LICENSE).
 
 ## Credits
 
-CalmResume is designed and maintained by [awekh studio](https://github.com/awekhstudio).
+CalmResume is designed and maintained by [@awekhstudio](https://ast.web.id).
